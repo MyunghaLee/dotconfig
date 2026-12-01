@@ -54,15 +54,15 @@
           "mcp"
         ]
       },
-      // "wordcraft": {
-      //   "type": "local",
-      //   "command": [
-      //     "wordcraft-cli",
-      //     "mcp",
-      //     "--connect",
-      //     "127.0.0.1:7992"
-      //   ]
-      // }
+      "wordcraft": {
+        "type": "local",
+        "command": [
+          "wordcraft-cli",
+          "mcp",
+          "--connect",
+          "127.0.0.1:7992"
+        ]
+      }
     }
   },
   "plugins": [

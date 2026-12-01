@@ -20,6 +20,10 @@ curl -fsSL https://raw.githubusercontent.com/sinelaw/fresh/refs/heads/master/scr
 
 # ----------------FOR PC-------------------
 
+# for monitor mirroring 
+dms plugins install displayMirror
+dms ipc call plugins enable displayMirror
+
 # kitty
 curl -L https://sw.kovidgoyal.net/kitty/installer.sh | sh /dev/stdin
 mkdir -p ~/.local/bin
