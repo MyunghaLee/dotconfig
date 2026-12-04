@@ -1,5 +1,5 @@
 pdf-engine: typst
 variables:
   margin: {x: 1in, y: 1in}
-  mainfont: "Noto Sans CJK KR"
-  # mainfont: "Pretendard"
+  header-includes: |
+    #set text(font: ("Arimo", "Noto Sans KR"))

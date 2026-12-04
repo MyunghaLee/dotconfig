@@ -284,6 +284,17 @@ do
   vim.opt.shiftwidth = 2 -- Number of spaces to use for each step of (auto)indent
   vim.opt.expandtab = true -- Convert tabs to spaces
 
+  -- Markdown: 런타임 ftplugin이 4칸을 강제하므로 2칸으로 덮어쓴다
+  vim.api.nvim_create_autocmd('FileType', {
+    pattern = 'markdown',
+    callback = function()
+      vim.opt_local.tabstop = 2
+      vim.opt_local.softtabstop = 2
+      vim.opt_local.shiftwidth = 2
+      vim.opt_local.expandtab = true
+    end,
+  })
+
   -- BUFFER NAVIGATION
   vim.keymap.set('n', 'H', '<cmd>bp<cr>', { desc = 'Move to the previous buffer' })
   vim.keymap.set('n', 'L', '<cmd>bn<cr>', { desc = 'Move to the next buffer' })

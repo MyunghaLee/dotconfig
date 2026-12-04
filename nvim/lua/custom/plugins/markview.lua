@@ -11,9 +11,10 @@ require("markview-smart-tables").setup({
 
 require("markview").setup({
     preview = {
-        enable = true,           -- 프리뷰 모드 활성화
+        enable = false,          -- 기본은 off, <leader>m 으로 켜기
         icon = "󰽉 ",
         split = "tab",    -- 'horizontal' | 'vertical' | 'tab'
+        splitview_winopts = { breakindent = false },
         -- 스마트 표는 소스 라인을 가상 텍스트로 덮으므로 커서가 보이지 않는다.
         -- 입력 모드에서만 원본 마크다운을 드러내 편집할 수 있게 한다.
         hybrid_modes = { "i" },

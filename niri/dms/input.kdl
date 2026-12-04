@@ -17,6 +17,6 @@ input {
         xkb {
             layout "us,kr"
         }
-        track-layout "global"
+        track-layout "window"
     }
 }

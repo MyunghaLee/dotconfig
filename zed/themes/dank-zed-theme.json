@@ -473,9 +473,9 @@
                 "terminal.ansi.blue": "#684fac",
                 "terminal.ansi.bright_blue": "#6f52bc",
                 "terminal.ansi.dim_blue": "#684fac",
-                "terminal.ansi.magenta": "#EADDFF",
+                "terminal.ansi.magenta": "#7861b7",
                 "terminal.ansi.bright_magenta": "#937fcb",
-                "terminal.ansi.dim_magenta": "#EADDFF",
+                "terminal.ansi.dim_magenta": "#7861b7",
                 "terminal.ansi.cyan": "#6750A4",
                 "terminal.ansi.bright_cyan": "#ad9ed5",
                 "terminal.ansi.dim_cyan": "#6750A4",
@@ -547,9 +547,9 @@
                         "selection": "#8b6b003D"
                     },
                     {
-                        "cursor": "#EADDFF",
-                        "background": "#EADDFF80",
-                        "selection": "#EADDFF3D"
+                        "cursor": "#7861b7",
+                        "background": "#7861b780",
+                        "selection": "#7861b73D"
                     },
                     {
                         "cursor": "#6750A4",
@@ -629,7 +629,7 @@
                         "font_weight": null
                     },
                     "keyword": {
-                        "color": "#EADDFF",
+                        "color": "#7861b7",
                         "font_style": "italic",
                         "font_weight": null
                     },
@@ -1231,9 +1231,9 @@
                 "terminal.ansi.blue": "#684fac",
                 "terminal.ansi.bright_blue": "#6f52bc",
                 "terminal.ansi.dim_blue": "#684fac",
-                "terminal.ansi.magenta": "#EADDFF",
+                "terminal.ansi.magenta": "#7861b7",
                 "terminal.ansi.bright_magenta": "#937fcb",
-                "terminal.ansi.dim_magenta": "#EADDFF",
+                "terminal.ansi.dim_magenta": "#7861b7",
                 "terminal.ansi.cyan": "#6750A4",
                 "terminal.ansi.bright_cyan": "#ad9ed5",
                 "terminal.ansi.dim_cyan": "#6750A4",
@@ -1305,9 +1305,9 @@
                         "selection": "#8b6b003D"
                     },
                     {
-                        "cursor": "#EADDFF",
-                        "background": "#EADDFF80",
-                        "selection": "#EADDFF3D"
+                        "cursor": "#7861b7",
+                        "background": "#7861b780",
+                        "selection": "#7861b73D"
                     },
                     {
                         "cursor": "#6750A4",
@@ -1387,7 +1387,7 @@
                         "font_weight": null
                     },
                     "keyword": {
-                        "color": "#EADDFF",
+                        "color": "#7861b7",
                         "font_style": "italic",
                         "font_weight": null
                     },
