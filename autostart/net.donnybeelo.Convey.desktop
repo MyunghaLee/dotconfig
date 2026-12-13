@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Convey
+X-XDP-Autostart=net.donnybeelo.Convey
+Exec=flatpak run --command=convey net.donnybeelo.Convey --gapplication-service
+X-Flatpak=net.donnybeelo.Convey

@@ -4,3 +4,8 @@ set adjust-open width
 
 # Mouse-selected text is written straight to the CLIPBOARD (Ctrl+V).
 set selection-clipboard clipboard
+
+unmap <Space>
+unmap <S-Space>
+map gf exec "sh -c 'pdffonts \"$FILE\" | tail -n +3 | cut -d\" \" -f1 | zenity --text-info --title=Fonts'"
+map gi feedkeys ":info<Return>"

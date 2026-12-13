@@ -120,6 +120,15 @@ flatpak install -y flathub com.rafaelmardojai.Blanket
 # remmina
 flatpak install -y flathub org.remmina.Remmina
 
+# carillon
+curl -sSL https://raw.githubusercontent.com/pimalaya/carillon/master/install.sh | PREFIX=~/.local sh
+
+# himalaya
+curl -sSL https://raw.githubusercontent.com/pimalaya/himalaya/master/install.sh | PREFIX=~/.local sh
+
+# ortie
+curl -sSL https://raw.githubusercontent.com/pimalaya/ortie/master/install.sh | PREFIX=~/.local sh
+
 # ----------- SUDO NEEDED -------------
 
 # tailscale

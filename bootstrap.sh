@@ -31,6 +31,18 @@ install -d -m 700 "$(dirname "$key_path")"
 ) && git-crypt unlock "$key_path"
 rm "$key_path"
 
+# atuin
+atuin login
+atuin sync
+
+# dict
+sudo systemctl enable --now dictd
+
 # dux settings
 dms-greeter sync
 dms-greeter enable
+
+# -------------- PC ---------------
+
+# Gnome Online Account Login
+

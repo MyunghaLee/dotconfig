@@ -22,6 +22,9 @@ source -- "$bash_config_dir/homebrew"
 # Keep Codex configuration and local state under the XDG data directory.
 export CODEX_HOME="$XDG_DATA_HOME/codex"
 
+# Keep Pi configuration under the XDG config directory (Pi defaults to ~/.pi/agent).
+export PI_CODING_AGENT_DIR="$XDG_CONFIG_HOME/pi"
+
 # User executables, TeX Live, and mise-managed tools.
 case :$PATH: in
   *:"$HOME/.local/bin":*) ;;

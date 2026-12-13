@@ -6,6 +6,7 @@ sudo apt install -y htop
 sudo apt install -y libimage-exiftool-perl
 sudo apt install -y distrobox
 sudo apt install -y r-base r-cran-ggplot2 r-cran-svglite
+sudo apt install -y dict dictd dict-wn
 
 # ------------- FOR PC ----------------
 

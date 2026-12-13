@@ -19,6 +19,7 @@
   "npm:corepack" = "latest"
   neovim = "latest"          # nvim
   pandoc = "latest"
+  pi = "latest"
   resvg = "latest"
   ripgrep = "latest"         # rg
   starship = "latest"
@@ -32,6 +33,7 @@
   "aqua:dalance/procs" = "latest"
   "github:clangd/clangd" = "latest"
   "github:atanunq/viu" = "latest"
+  "github:binwiederhier/ntfy" = "latest"
   bitwarden = "latest"       # bw
   chezmoi = "latest"
   codex = "latest"

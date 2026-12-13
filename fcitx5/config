@@ -55,13 +55,13 @@ AltTriggerKeys=
 # Show preedit in application
 # PreeditEnabledByDefault=True
 # Show Input Method Information when switch input method
-ShowInputMethodInformation=False
+# ShowInputMethodInformation=True
 # Show Input Method Information when changing focus
-# showInputMethodInformationWhenFocusIn=False
+showInputMethodInformationWhenFocusIn=True
 # Show compact input method information
-CompactInputMethodInformation=False
+# CompactInputMethodInformation=True
 # Show first input method information
-ShowFirstInputMethodInformation=False
+# ShowFirstInputMethodInformation=True
 # Default Candidates per page
 # DefaultPageSize=5
 # Override XKB Option
