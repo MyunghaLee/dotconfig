@@ -5,7 +5,8 @@ mkdir -p $HOME/.local/bin
 
 curl -fsS https://dl.brave.com/install.sh | FLAVOR=origin sh # brave origin
 git clone https://github.com/chr314/nautilus-copy-path.git && cd nautilus-copy-path && make install # nautilus extension
-flatpak install -y flathub org.gnome.Decibels com.slack.Slack com.spotify.Client us.zoom.Zoom com.discordapp.Discord com.rafaelmardojai.Blanket org.remmina.Remmina # flathub tools
+flatpak install -y flathub org.gnome.Decibels com.slack.Slack com.spotify.Client us.zoom.Zoom com.discordapp.Discord com.rafaelmardojai.Blanket org.remmina.Remmina net.donnybeelo.Convey # flathub tools
+flatpak --user install --from https://app.linux-packages.notion.com/notion.flatpakref # notion
 
 # kitty
 curl -L https://sw.kovidgoyal.net/kitty/installer.sh | sh /dev/stdin

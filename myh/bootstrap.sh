@@ -10,6 +10,12 @@ dms ipc call plugins enable displayMirror
 # Gnome Online Account Login
 # Do Yourself With GUI!
 
+# Touchcursor
+# go Dropbox/xdg-data/touchcursor and install
+
+# Convey
+# change font and resolve core spinning issue
+
 # ---------FOR PERSONAL SERVER---------
 # Dropbox
 nohup "$HOME/.dropbox-dist/dropboxd" >"/dev/null" 2>&1 </dev/null &
@@ -52,4 +58,23 @@ EOF
 # atuin
 atuin login
 atuin sync
+
+# codex
+codex plugin marketplace add DietrichGebert/ponytail
+codex plugin add ponytail@ponytail
+# # add below to $CODEX_HOME/config.toml
+# [model_providers.opencode-go]
+# name = "OpenCode Go"
+# base_url = "https://opencode.ai/inference/go/openai/v1"
+# env_key = "OPENCODE_API_KEY"
+# wire_api = "responses"
+# # add below to $CODEX_HOME/deepseek.config.toml
+# model = "deepseek-v4.1-flash"
+# model_provider = "opencode-go"
+# model_context_window = 1048576
+# model_reasoning_effort = "max"
+# # AGENTS.md for projects which need deepseek workers.
+codex remote-control start
+codex remote-control pair
+
 

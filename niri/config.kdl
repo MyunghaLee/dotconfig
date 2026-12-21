@@ -336,6 +336,7 @@ include optional=true "dms/input.kdl"
 // switch that column to tabbed display so it shows as a tab stack. This also
 // covers columns created before the default-column-display change above.
 binds {
+    Super+Shift+F12 repeat=false allow-inhibiting=false hotkey-overlay-title="Recover Touchcursor keyboard" { spawn-sh "python3 ~/.config/touchcursor/keyboard-reset.py recover"; }
     Mod+Alt+C hotkey-overlay-title="Toggle Center Column" { spawn-sh "~/.config/niri/toggle-center.sh"; }
     Mod+BracketLeft repeat=false { spawn-sh "niri msg action consume-or-expel-window-left && niri msg action set-column-display tabbed"; }
     Mod+Page_Up { focus-window-up; }

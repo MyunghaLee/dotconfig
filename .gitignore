@@ -24,6 +24,7 @@
 !/mise/**
 !/niri/**
 !/nvim/**
+!/fonts/**
 !/opencode/opencode.json
 !/opencode/tui.json
 !/opencode/cli.json
@@ -56,3 +57,4 @@
 
 /fcitx5/conf/cached_layouts
 /dms/plugins
+/bash/local_config
