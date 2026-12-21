@@ -9,6 +9,7 @@
 !/autostart/**
 !/bash/**
 !/bat/**
+!/bin/README.md
 !/blesh/**
 !/bottom/**
 !/distrobox/**
