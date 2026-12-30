@@ -1,7 +1,7 @@
 # Tool initialization and shell integrations.
 
-if [[ -x $HOME/.local/bin/mise ]]; then
-  eval "$("$HOME/.local/bin/mise" activate bash)"
+if command -v mise >/dev/null 2>&1; then
+  eval "$(mise activate bash)"
 fi
 
 # Pick the first editor available on this machine.
